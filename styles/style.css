@@ -4,9 +4,7 @@
 }
 
 body {
-    padding-bottom:5.5em;
-/*   background-image:linear-gradient(beige,black,black); */
-    
+    padding-bottom:5.5em;    
     overflow-x:clip;
 }
 
@@ -19,6 +17,7 @@ h1 {
 }
 span {
     font-weight: 300;
+    color: yellow;
 }
 
 
