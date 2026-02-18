@@ -1,0 +1,235 @@
+* {
+    margin:0;
+    padding:0;
+}
+
+body {
+    padding-bottom:5.5em;
+/*   background-image:linear-gradient(beige,black,black); */
+    
+    overflow-x:clip;
+}
+
+
+
+h1 {
+    font-size: 4em;
+    font-weight: 200;
+    font-family: "Bitcount Grid Double", system-ui;
+}
+span {
+    font-weight: 300;
+}
+
+
+section div {
+    opacity:.7;
+    position: fixed;
+
+    width: 20em;
+    height: 20em;
+    background: blue;
+    clip-path: polygon(
+    59% 0%, 
+    63% 28%, 
+    98% 35%, 
+    72% 57%, 
+    83% 93%, 
+    50% 72%, 
+    21% 91%, 
+    28% 57%, 
+    2% 35%, 
+    37% 32%
+    );
+
+    top: .5em;
+    left: .5em;
+    
+    @media (prefers-reduced-motion: no-preference) {
+    @supports (animation-timeline: scroll()) {
+        animation: verspin linear both;
+        animation-timeline: scroll();
+    }
+    }
+}
+
+
+
+
+
+
+
+section div:nth-of-type(2) {
+    width: 35em;
+    height: 35em;
+    background: purple;
+    clip-path: polygon(
+    45% 0%, 
+    63% 28%, 
+    98% 35%, 
+    72% 57%, 
+    83% 87%, 
+    50% 72%, 
+    21% 91%, 
+    28% 57%, 
+    2% 35%, 
+    40% 32%
+    );
+    
+    top: 3em;
+    left: 2em;
+    
+    
+    @media (prefers-reduced-motion: no-preference) {
+    @supports (animation-timeline: scroll()) {
+        animation: rolspin linear both;
+        animation-timeline: scroll();
+    }
+
+    }
+}
+
+
+
+
+
+
+
+section div:nth-of-type(3) {
+    width: 27em;
+    height: 27em;
+    background: green;
+    clip-path: polygon(
+    51% 0%, 
+    63% 28%, 
+    98% 35%, 
+    72% 57%, 
+    83% 87%, 
+    50% 72%, 
+    21% 91%, 
+    28% 57%, 
+    2% 35%, 
+    40% 32%
+    );
+    top: 11em;
+    left: 25em;
+    
+    @media (prefers-reduced-motion: no-preference) {
+    @supports (animation-timeline: scroll()) {
+        animation: dubbelspin linear both;
+        animation-timeline: scroll();
+    }
+    
+}
+} 
+    
+
+
+
+
+
+
+
+
+body > div {
+    position: relative;
+    width: 3em;
+    height: 3em;
+    background: red;
+    clip-path: polygon(
+    51% 0%, 
+    63% 28%, 
+    98% 35%, 
+    72% 57%, 
+    83% 87%, 
+    50% 72%, 
+    21% 91%, 
+    28% 57%, 
+    2% 35%, 
+    40% 32%
+    );
+    
+    @media (prefers-reduced-motion: no-preference) {
+    @supports (animation-timeline: scroll()) {
+        animation-name: slide;
+        animation-timing-function:linear;
+        animation-timeline: view();
+            animation-range: entry 100% entry 200%;
+        animation-fill-mode:forwards;
+
+        position:sticky;
+        top:calc(100vh - 6rem);
+    }
+    }
+}
+
+
+@keyframes verspin {
+
+    0% {
+    transform: translate(.5em, .5em) rotateY(0turn) scale(1);
+    }
+
+    50% {
+    transform: translate(.5em, 20em) rotateY(2.5turn) scale(1);
+    }
+
+    100% {
+    transform: translate(calc(100vw - 10em - 4em), 27em) rotateY(5turn) scale(.2);
+    }
+}
+
+
+@keyframes rolspin {
+
+    0% {
+    transform: translate(8em, 3em) rotateX(0turn) scale(1);
+    }
+
+    50% {
+    transform: translate(20em, 1em) rotateX(2.5turn) scale(1);
+    }
+
+    
+
+    100% {
+    transform: translate(calc(100vw - 10em - 17em), 17em) rotateX(5turn) scale(.1);
+    }
+}
+
+
+@keyframes dubbelspin {
+
+    0% {
+    transform: translate(0, 0) scale(1) rotate(0deg);
+    }
+
+    50% {
+    transform: translate(11em, 11em) scale(4) rotate(180deg);
+    }
+
+    100% {
+    transform: translate(-100em, 11em) scale(4) rotate(360deg);
+    }
+}
+
+
+@keyframes slide {
+    
+    0% {
+    translate: 0em;
+    }
+    
+    100% {
+    translate: calc(100vw - 200%);
+    scale: 1.3;
+    }
+
+}
+
+
+
+
+
+
+
