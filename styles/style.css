@@ -8,18 +8,16 @@ body {
     overflow-x:clip;
 }
 
-
-
 h1 {
     font-size: 4em;
     font-weight: 200;
     font-family: "Bitcount Grid Double", system-ui;
 }
+
 span {
     font-weight: 300;
     color: yellow;
 }
-
 
 section div {
     opacity:.7;
@@ -48,13 +46,9 @@ section div {
     @supports (animation-timeline: scroll()) {
         animation: verspin linear both;
         animation-timeline: scroll();
-    }
+        }
     }
 }
-
-
-
-
 
 
 
@@ -83,15 +77,9 @@ section div:nth-of-type(2) {
     @supports (animation-timeline: scroll()) {
         animation: rolspin linear both;
         animation-timeline: scroll();
-    }
-
+        }
     }
 }
-
-
-
-
-
 
 
 section div:nth-of-type(3) {
@@ -117,17 +105,9 @@ section div:nth-of-type(3) {
     @supports (animation-timeline: scroll()) {
         animation: dubbelspin linear both;
         animation-timeline: scroll();
+        }
     }
-    
-}
 } 
-    
-
-
-
-
-
-
 
 
 body > div {
@@ -158,7 +138,7 @@ body > div {
 
         position:sticky;
         top:calc(100vh - 6rem);
-    }
+        }
     }
 }
 
@@ -188,8 +168,6 @@ body > div {
     50% {
     transform: translate(20em, 1em) rotateX(2.5turn) scale(1);
     }
-
-    
 
     100% {
     transform: translate(calc(100vw - 10em - 17em), 17em) rotateX(5turn) scale(.1);
@@ -223,7 +201,6 @@ body > div {
     translate: calc(100vw - 200%);
     scale: 1.3;
     }
-
 }
 
 
